@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "599727239673",
+    "project_id": "chrip-89112",
+    "storage_bucket": "chrip-89112.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599727239673:android:56e00c76700745e641cd28",
+        "android_client_info": {
+          "package_name": "com.example.chrip"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "599727239673-m5diei0o0e3h91b79j9qsllvffsbbsu0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzobpLuCzg7fMA2sTbcni5_xf77jylX5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "599727239673-m5diei0o0e3h91b79j9qsllvffsbbsu0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "599727239673-5r3u8o8glbe4522mvvm02b2olt5uvh8u.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chrip"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
